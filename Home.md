@@ -7,4 +7,4 @@
 ***
 
 
-### [Макет Figma](https://www.figma.com/file/IiC16Cx0sXBLZZbb4nOIRe/Warehouse-Team-Project?node-id=0-1&t=thKamec02B45OaPD-0)
+### [Макет Figma](https://www.figma.com/file/IiC16Cx0sXBLZZbb4nOIRe/Warehouse-Team-Project?node-id=0%3A1&t=JhDXCum4P7ZbPNUl-1)
